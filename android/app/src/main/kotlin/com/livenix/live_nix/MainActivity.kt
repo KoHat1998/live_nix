@@ -1,0 +1,5 @@
+package com.livenix.live_nix
+
+import io.flutter.embedding.android.FlutterFragmentActivity
+
+class MainActivity: FlutterFragmentActivity()
